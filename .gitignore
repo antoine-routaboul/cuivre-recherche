@@ -1,0 +1,11 @@
+data/
+raw/
+*.parquet
+*.xlsx
+*.xls
+*.7z
+*.zip
+*.csv
+.DS_Store
+__pycache__/
+.venv/
